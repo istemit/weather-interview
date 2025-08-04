@@ -1,0 +1,31 @@
+{
+  "configurations" : [
+    {
+      "id" : "AC5D85FC-8A03-40CC-9CA9-B0B1F705ED93",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Weather.xcodeproj",
+      "identifier" : "06D3DE91221F37B900818A5C",
+      "name" : "Weather"
+    },
+    "testExecutionOrdering" : "random",
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Weather.xcodeproj",
+        "identifier" : "129A13CA2A8D63FF000E3AFA",
+        "name" : "WeatherTests"
+      }
+    }
+  ],
+  "version" : 1
+}
